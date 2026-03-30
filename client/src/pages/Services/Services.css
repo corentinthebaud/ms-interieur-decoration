@@ -1,0 +1,181 @@
+/* =====================================================
+   1️⃣ SECTION PRINCIPALE
+   ===================================================== */
+
+.services {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* On garde seulement l'espacement */
+.services h1 {
+  margin-bottom: 40px;
+}
+
+
+/* =====================================================
+   2️⃣ ARTICLE DU HAUT
+   ===================================================== */
+
+.service-presentation {
+  background-color: var(--bg-color-dark);
+  color: var(--text-light);
+
+  padding: 40px;
+  border-radius: 8px;
+  margin: 0 auto 50px auto;
+  max-width: 900px;
+}
+
+.service-presentation p {
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   3️⃣ GRID
+   ===================================================== */
+
+.services-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+/* =====================================================
+   4️⃣ ARTICLES BAS
+   ===================================================== */
+
+.customer,
+.professional-customer {
+  background-color: #C6B3AF; /* couleur secondaire (à mettre en variable plus tard si tu veux) */
+  color: var(--bg-color-dark);
+
+  padding: 40px 30px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.customer:hover,
+.professional-customer:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =====================================================
+   5️⃣ TITRES
+   ===================================================== */
+
+/* Le font-family vient du global */
+
+.customer h3,
+.professional-customer h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.customer h4 {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+
+/* =====================================================
+   6️⃣ PARAGRAPHES
+   ===================================================== */
+
+.customer p,
+.professional-customer p {
+  margin-bottom: 10px;
+}
+
+
+/* =====================================================
+   7️⃣ LISTES (CUSTOMER)
+   ===================================================== */
+
+.customer ul {
+  padding: 0;
+  margin: 3px 0;
+}
+
+.customer li {
+  margin-bottom: 5px;
+  line-height: 1.5;
+  position: relative;
+  padding-left: 18px;
+}
+
+.customer li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--bg-color-dark);
+  font-weight: bold;
+}
+
+
+/* =====================================================
+   8️⃣ TEXTES SPÉCIAUX
+   ===================================================== */
+
+.price {
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.option {
+  margin-top: 8px;
+  font-style: italic;
+}
+
+
+/* =====================================================
+   9️⃣ BOUTON
+   ===================================================== */
+
+.service-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 26px;
+
+  background-color: var(--bg-color-dark);
+  color: var(--text-light);
+
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.service-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.services a {
+  text-decoration: none;
+}
+
+
+/* =====================================================
+   🔟 RESPONSIVE
+   ===================================================== */
+
+@media (min-width: 768px) {
+  .services-grid {
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+  }
+
+  .services-grid article {
+    width: 100%;
+    max-width: 500px;
+  }
+}

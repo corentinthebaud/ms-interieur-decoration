@@ -1,0 +1,116 @@
+/* =====================================================
+   PAGE 404
+   ===================================================== */
+
+.not-found {
+  min-height: calc(100vh - 140px);
+  padding: 60px 20px;
+  background-color: #eaded4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.not-found-card {
+  width: 100%;
+  max-width: 760px;
+  background-color: #884c42;
+  color: #f5ede6;
+  border-radius: 18px;
+  padding: 50px 25px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.not-found-code {
+  font-size: clamp(58px, 12vw, 110px);
+  line-height: 1;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #0a0707;
+}
+
+.not-found-card h1 {
+  margin: 0 0 18px;
+}
+
+.not-found-text {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 auto 12px;
+  max-width: 520px;
+}
+
+.not-found-subtext {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0 auto;
+  max-width: 520px;
+  opacity: 0.95;
+}
+
+.not-found-actions {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.not-found-btn {
+  text-decoration: none;
+  border-radius: 28px;
+  padding: 13px 24px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 210px;
+  box-sizing: border-box;
+}
+
+.not-found-btn.primary {
+  background-color: #eaded4;
+  color: #884c42;
+}
+
+.not-found-btn.secondary {
+  background-color: transparent;
+  color: #f5ede6;
+  border: 1.5px solid #eaded4;
+}
+
+.not-found-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+/* =====================================================
+   TABLETTE
+   ===================================================== */
+
+@media (min-width: 768px) {
+  .not-found {
+    padding: 90px 30px;
+  }
+
+  .not-found-card {
+    padding: 70px 50px;
+  }
+
+  .not-found-actions {
+    flex-direction: row;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .not-found-text {
+    font-size: 17px;
+  }
+
+  .not-found-subtext {
+    font-size: 16px;
+  }
+}

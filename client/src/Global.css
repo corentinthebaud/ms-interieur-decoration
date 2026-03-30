@@ -1,0 +1,149 @@
+/* ======================================================
+   1️⃣ VARIABLES GLOBALES (DESIGN SYSTEM)
+====================================================== */
+
+:root {
+
+  /* Couleurs */
+  --bg-color-dark: #884c42;
+  --bg-color-light: #eaded4;
+
+  --text-light: #F5EDE6;
+  --text-dark: #1a1a1a;
+
+  /* Typographies */
+  --font-body: 'Livvic', sans-serif;
+  --font-title: 'Euphoria Script', cursive;
+
+  /* Tailles */
+  --font-size-base: 16px;
+  --font-size-h1: 32px;
+  --font-size-h2: 28px;
+  --font-size-h3: 22px;
+  --font-size-h4: 20px;
+}
+
+
+/* ======================================================
+   2️⃣ RESET GLOBAL
+====================================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.7;
+  background-color: var(--bg-color-light);
+  color: var(--text-dark);
+}
+
+ul {
+  list-style-type: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* ======================================================
+   3️⃣ FONTS PERSONNALISÉES
+====================================================== */
+
+@font-face {
+  font-family: 'Livvic';
+  font-weight: 400;
+  font-style: normal;
+  src: url('./src/assets/fonts/Livvic-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Euphoria Script';
+  font-weight: 400;
+  font-style: normal;
+  src: url('./src/assets/fonts/EuphoriaScript-Regular.ttf') format('truetype');
+}
+
+
+/* ======================================================
+   4️⃣ TITRES GLOBAUX
+====================================================== */
+
+h1 {
+  font-family: var(--font-body);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--bg-color-dark);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-family: var(--font-body);
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-family: var(--font-body);
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+h4 {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+h5,
+h6 {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+p {
+  margin-bottom: 15px;
+}
+
+
+/* ======================================================
+   5️⃣ SECTIONS UTILITAIRES
+====================================================== */
+
+.section-dark {
+  background-color: var(--bg-color-dark);
+  color: var(--text-light);
+}
+
+.section-light {
+  background-color: var(--bg-color-light);
+  color: var(--text-dark);
+}
+
+
+/* ======================================================
+   6️⃣ RESPONSIVE TYPOGRAPHIE
+====================================================== */
+
+@media (min-width: 768px) {
+
+  :root {
+    --font-size-h1: 42px;
+    --font-size-h2: 36px;
+    --font-size-h3: 24px;
+    --font-size-h4: 22px;
+  }
+
+}

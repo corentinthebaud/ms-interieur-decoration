@@ -1,0 +1,213 @@
+/* =====================================================
+   1️⃣ SECTION HOME (Mobile First)
+   ===================================================== */
+
+.home {
+  padding: 40px 15px;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   2️⃣ TITRE
+   ===================================================== */
+
+.title {
+  margin-bottom: 30px;
+}
+
+/* =====================================================
+   3️⃣ CAROUSEL
+   ===================================================== */
+
+.home .carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 40px;
+  width: min(100%, 1400px);
+  box-sizing: border-box;
+}
+
+.home .carousel-images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.home .img-wrapper {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  flex-shrink: 1;
+}
+
+.home .img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.home .arrow {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: var(--bg-color-dark);
+  flex-shrink: 0;
+}
+
+/* =====================================================
+   4️⃣ PRESENTATION
+   ===================================================== */
+
+.home .presentation {
+  background-color: var(--bg-color-dark);
+  color: var(--text-light);
+  padding: 35px 20px;
+  border-radius: 6px;
+  margin: 0 auto 30px auto;
+  max-width: 900px;
+}
+
+.home .presentation h2 {
+  margin-bottom: 20px;
+}
+
+.home .presentation p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.home .presentation h4 {
+  margin: 25px 0 10px;
+}
+
+.home .email {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.home .email img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.home .contact-text {
+  margin-top: 10px;
+}
+
+/* =====================================================
+   5️⃣ BOUTONS
+   ===================================================== */
+
+.home .buttons {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.home .btn-outline,
+.home .btn-filled {
+  background-color: #c6b3af;
+  color: var(--bg-color-dark);
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.home .btn-outline:hover,
+.home .btn-filled:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* =====================================================
+   6️⃣ TABLETTE ≥ 768px
+   ===================================================== */
+
+@media (min-width: 768px) {
+  .home {
+    padding: 60px 20px;
+  }
+
+  .home .title {
+    margin-bottom: 40px;
+  }
+
+  .home .carousel {
+    width: min(100%, 1200px);
+    gap: 18px;
+  }
+
+  .home .carousel-images {
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .home .img-wrapper {
+    width: min(42vw, 420px);
+    max-width: 420px;
+  }
+
+  .home .arrow {
+    font-size: 28px;
+  }
+
+  .home .presentation {
+    max-width: 900px;
+    padding: 50px 40px;
+  }
+
+  .home .buttons {
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .home .btn-outline,
+  .home .btn-filled {
+    padding: 12px 30px;
+  }
+}
+
+/* =====================================================
+   7️⃣ GRAND ÉCRAN ≥ 1200px
+   ===================================================== */
+
+@media (min-width: 1200px) {
+  .home .carousel {
+    width: min(100%, 1400px);
+    gap: 24px;
+  }
+
+  .home .img-wrapper {
+    width: min(40vw, 520px);
+    max-width: 520px;
+  }
+
+  .home .arrow {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Ms-interieur",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,140 @@
+/* Footer de base pour mobile */
+.footer {
+  background-color: #884C42;
+  color: #F5EDE6;
+  font-family: 'Livvic', sans-serif;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-top h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #F5EDE6;
+}
+
+.footer-top h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.footer-divider-horizontal {
+  width: 90%;
+  height: 1px;
+  background-color: #F5EDE6;
+  margin: 20px auto;
+  opacity: 0.5;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.contact-item img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  background-color: #EADED4;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.footer-divider-vertical {
+  display: none; /* pas nécessaire sur mobile */
+}
+
+.footer-right p {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.footer-right .links {
+  font-size: 14px;
+}
+
+/* STYLE DES LIENS */
+.footer-right .links a {
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+  cursor: pointer;
+}
+
+/* ligne animée au hover */
+.footer-right .links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 1px;
+  background-color: #F5EDE6;
+  transition: width 0.3s ease;
+}
+
+.footer-right .links a:hover::after {
+  width: 100%;
+}
+
+/* Responsive tablette / desktop */
+@media (min-width: 768px) {
+
+  .footer {
+    padding: 60px 40px;
+    text-align: center;
+  }
+
+  /* largeur contrôlée et centrée */
+  .footer-content {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .footer-left {
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .footer-divider-vertical {
+    display: block;
+    width: 1px;
+    height: 150px;
+    background-color: #F5EDE6;
+    opacity: 0.5;
+  }
+
+  .footer-right {
+    text-align: center;
+  }
+
+  .footer-right p {
+    font-size: 20px;
+  }
+
+  .footer-right .links {
+    font-size: 18px;
+  }
+}

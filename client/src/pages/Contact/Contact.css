@@ -1,0 +1,384 @@
+/* =========================
+   CONTACT PAGE – MOBILE FIRST
+========================= */
+
+.contact-page {
+  background-color: #EADED4;
+  padding: 60px 20px;
+  font-family: 'Livvic', sans-serif;
+  text-align: center;
+}
+
+.form-note {
+  margin-bottom: 25px;
+  color: #884C42;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =========================
+   TITRE
+========================= */
+
+.contact-title {
+  color: #884C42;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* =========================
+   CARD FORMULAIRE
+========================= */
+
+.contact-form {
+  background-color: #884C42;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 30px 25px;
+  border-radius: 16px;
+  color: #F5EDE6;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   ESPACEMENT DES SECTIONS
+========================= */
+
+.section-block {
+  margin-top: 8px;
+}
+
+.section-row {
+  margin-top: 8px;
+}
+
+/* =========================
+   ROWS & COLUMNS
+========================= */
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  flex: 1;
+}
+
+/* =========================
+   FIELD
+========================= */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  width: 100%;
+}
+
+/* =========================
+   LABELS
+========================= */
+
+.field label,
+.group-label {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.group-label {
+  margin-bottom: 10px;
+}
+
+/* =========================
+   INPUTS & TEXTAREA
+========================= */
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  background-color: #EADED4;
+  font-family: 'Livvic', sans-serif;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 2px solid #F5EDE6;
+  background-color: #f3e6de;
+}
+
+textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+/* =========================
+   INPUT AVEC UNITÉ
+========================= */
+
+.input-unit {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-unit input {
+  flex: 1;
+}
+
+.input-unit span {
+  color: #F5EDE6;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* =========================
+   FILE INPUT (UPLOAD PDF)
+========================= */
+
+.field input[type="file"] {
+  background-color: transparent;
+  padding: 10px 0;
+  color: #F5EDE6;
+}
+
+.field input[type="file"]::file-selector-button {
+  background-color: #EADED4;
+  color: #884C42;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: 'Livvic', sans-serif;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.field input[type="file"]::file-selector-button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   LISTE DES FICHIERS
+========================= */
+
+.file-list {
+  margin-top: 12px;
+  text-align: left;
+}
+
+.file-list-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #F5EDE6;
+}
+
+.file-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background-color: rgba(245, 237, 230, 0.12);
+  border-radius: 10px;
+  padding: 10px 12px;
+  min-height: 40px;
+}
+
+.file-name {
+  font-size: 14px;
+  color: #F5EDE6;
+  word-break: break-word;
+}
+
+/* =========================
+   BOUTON SUPPRIMER FICHIER
+========================= */
+
+.remove-file-btn {
+  background-color: #EADED4;
+  color: #884C42;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-family: 'Livvic', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.remove-file-btn::before {
+  content: "🗑";
+  margin-right: 6px;
+}
+
+.remove-file-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.remove-file-btn:active {
+  transform: translateY(0);
+}
+
+/* =========================
+   RADIO & CHECKBOX
+========================= */
+
+.radio-group,
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.radio-group label,
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #EADED4;
+  cursor: pointer;
+}
+
+/* =========================
+   CASE CGU
+========================= */
+
+.checkbox-consent {
+  display: flex;
+  justify-content: center;
+}
+
+.checkbox-consent label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.checkbox-consent input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.checkbox-consent a {
+  color: #F5EDE6;
+  text-decoration: underline;
+}
+
+/* =========================
+   MENTION RGPD
+========================= */
+
+.rgpd-note {
+  font-size: 12px;
+  opacity: 0.85;
+  line-height: 1.5;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* =========================
+   BOUTON SUBMIT
+========================= */
+
+.submit-btn {
+  background-color: #EADED4;
+  color: #884C42;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: center;
+  margin-top: 25px;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   DESKTOP
+========================= */
+
+@media (min-width: 768px) {
+  .contact-page {
+    padding: 90px 40px;
+  }
+
+  .contact-title {
+    font-size: 34px;
+  }
+
+  .contact-form {
+    max-width: 950px;
+    padding: 60px;
+    gap: 30px;
+  }
+
+  .row {
+    flex-direction: row;
+    gap: 60px;
+  }
+
+  .field {
+    flex: 1;
+  }
+
+  textarea {
+    min-height: 90px;
+  }
+
+  .section-block,
+  .section-row {
+    margin-top: 12px;
+  }
+}

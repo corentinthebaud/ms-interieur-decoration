@@ -1,0 +1,47 @@
+/* =====================================================
+   SECTION ABOUT ME
+   ===================================================== */
+
+.about-me {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* On garde seulement l'espacement */
+.about-me h1 {
+  margin-bottom: 40px;
+}
+
+/* On garde seulement l'espacement */
+.about-me h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+/* =====================================================
+   ARTICLE CARD
+   ===================================================== */
+
+.about-me article {
+  background-color: var(--bg-color-dark);
+  color: var(--text-light);
+
+  padding: 50px 40px;
+  border-radius: 12px;
+
+  max-width: 900px;
+  margin: 0 auto;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  text-align: left;
+}
+
+
+/* =====================================================
+   TEXTE
+   ===================================================== */
+
+.about-me p {
+  line-height: 1.8;
+}
