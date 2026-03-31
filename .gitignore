@@ -1,6 +1,22 @@
-.yarn
+# dependencies
 node_modules
+.yarn
+
+# env (TRÈS IMPORTANT)
+.env
+.env.local
+.env.production
+
+# build
+dist
+client/build
+
+# logs
+*.log
+
+# system
 .DS_Store
+
+# IDE
 .idea
 .vscode
-uploads
